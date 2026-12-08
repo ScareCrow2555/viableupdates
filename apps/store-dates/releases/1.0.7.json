@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "app_id": "store-dates",
+  "version": "1.0.7",
+  "minimum_supported_version": "1.0.6",
+  "released_at": "2026-12-08T11:43:42Z",
+  "release_notes": "Store Dates 1.0.7. Package barcode scans now match register-format UPCs (11 digits without the check digit) directly. Platform admins can create product-data API keys for the Store Dates MCP tool (product data only, keys expire after 90 days). Check for updates now explains when an installation is newer than the update channel. Security updates for Laravel and Symfony. Runs a database migration.",
+  "release_url": "https://github.com/ScareCrow2555/viableupdates/releases/tag/store-dates-v1.0.7",
+  "asset_url": "https://github.com/ScareCrow2555/viableupdates/releases/download/store-dates-v1.0.7/store-dates-1.0.7.vfu",
+  "asset_encryption": "xchacha20poly1305-secretstream",
+  "encrypted_sha256": "e4bab863555e52331c53a294e40baaa7f73546815d8ee7db8ad0cf4ff8602b36",
+  "plaintext_sha256": "e1dbeabd8bb79bc424ab2b9797ccea149179a71ff80b281fc16ef86fa2e71e8d",
+  "key_id": "store-dates-prod-1",
+  "requires_migrations": true,
+  "requires_source_sync": false,
+  "update_mode": "automatic",
+  "critical": false
+}
