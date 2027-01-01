@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "app_id": "store-dates",
+  "version": "1.0.9",
+  "minimum_supported_version": "1.0.7",
+  "released_at": "2027-01-01T12:59:32Z",
+  "release_notes": "Store Dates 1.0.9. Security updates for Laravel, Symfony and other installed packages. The admin product-data API now has separate limits for reading and for changes. Nothing changes on the screens. No database changes.",
+  "release_url": "https://github.com/ScareCrow2555/viableupdates/releases/tag/store-dates-v1.0.9",
+  "asset_url": "https://github.com/ScareCrow2555/viableupdates/releases/download/store-dates-v1.0.9/store-dates-1.0.9.vfu",
+  "asset_encryption": "xchacha20poly1305-secretstream",
+  "encrypted_sha256": "df3fd7b20cd3fb49f73cf484bf80cfd45ba6b7d36980e97d96e04f0d2b18f38d",
+  "plaintext_sha256": "af6625c406868875de98b822ed76d5970d713bb351e7801b067031ccb7e17521",
+  "key_id": "store-dates-prod-1",
+  "requires_migrations": false,
+  "requires_source_sync": false,
+  "update_mode": "automatic",
+  "critical": true
+}
